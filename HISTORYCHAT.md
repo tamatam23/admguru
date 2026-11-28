@@ -151,5 +151,29 @@ git push origin main
 
 ---
 
-*Dokumen ini dibuat otomatis oleh agen AI pada: 2026-11-28 pukul 22:06 WIB*
-*Konversasi asli: Antigravity IDE, session ID: a1a59e57-5789-4942-80b1-e6390eab31c2*
+---
+
+## 🔁 Protokol Lanjut Sesi
+
+**Kata kunci dari pemilik proyek: `lanjut`**
+
+Setiap kali pemilik proyek mengetik **"lanjut"**, agen AI wajib:
+1. **Baca seluruh file `HISTORYCHAT.md` ini terlebih dahulu** sebelum mengerjakan apapun.
+2. Konfirmasi kepada pemilik proyek bahwa sudah membaca dan pahami konteks penuh.
+3. Tanyakan apa yang ingin dikerjakan selanjutnya, atau lanjutkan dari bagian **"Yang Belum Dikerjakan"** di dokumen ini.
+
+Tujuan: **mencegah agen AI lupa konteks, salah asumsi, atau mengulang pekerjaan yang sudah selesai.**
+
+---
+
+## 📅 Log Update Dokumen
+
+| Tanggal | Pembaruan |
+| :--- | :--- |
+| 2026-11-28 | Dokumen dibuat. Fondasi proyek selesai 100%. Skills diinstal. Protokol "lanjut" ditetapkan. |
+
+---
+
+*Dokumen ini dibuat dan dikelola oleh agen AI — Antigravity IDE*
+*Konversasi asli: session ID: a1a59e57-5789-4942-80b1-e6390eab31c2*
+*Terakhir diupdate: 2026-11-28 pukul 22:20 WIB*
