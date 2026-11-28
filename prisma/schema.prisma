@@ -1,0 +1,53 @@
+// Prisma schema file for AdmGuru
+// Optimized for Neon PostgreSQL and Vercel
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// User model for Guru / Admin
+model User {
+  id        String    @id @default(cuid())
+  email     String    @unique
+  name      String?
+  role      String    @default("GURU") // ADMIN, GURU, KEPALA_SEKOLAH
+  createdAt DateTime  @default(now())
+  updatedAt DateTime  @updatedAt
+
+  profile   Profile?
+  classes   Class[]
+
+  @@map("users")
+}
+
+// Detail profil guru
+model Profile {
+  id        String   @id @default(cuid())
+  userId    String   @unique
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  nip       String?
+  mapel     String?  // Mata Pelajaran
+  school    String?  // Nama Sekolah
+  phone     String?
+
+  @@map("profiles")
+}
+
+// Manajemen data kelas & administrasi
+model Class {
+  id           String   @id @default(cuid())
+  name         String   // Contoh: "Kelas 7A", "Kelas 10 MIPA 1"
+  grade        Int?     // Tingkat kelas (7, 8, 9, 10, dll)
+  academicYear String   // Tahun Ajaran (contoh: "2026/2027")
+  teacherId    String
+  teacher      User     @relation(fields: [teacherId], references: [id], onDelete: Cascade)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  @@map("classes")
+}
